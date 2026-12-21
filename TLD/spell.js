@@ -1,6 +1,5 @@
 /**
- * "The Last Dungeon" - JavaScript Port (Browser)
- * Spells System - Converted from src/spells.py
+ * "The Last Dungeon"
  */
 
 const SpellType = {
